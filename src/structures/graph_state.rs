@@ -27,6 +27,7 @@ impl GraphState {
         }
         gs
     }
+    #[allow(clippy::needless_range_loop)]
     pub fn from_adj(adj: Vec<Vec<bool>>) -> Self {
         let n = adj.len();
         for row in adj.iter() {

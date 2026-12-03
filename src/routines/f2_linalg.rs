@@ -48,13 +48,7 @@ pub fn row_echelon(table: &mut Matrix, k: usize) {
 pub fn diagonalize(table: &mut Matrix, friend: &mut Matrix, rank: usize) {
     let n = table.first().unwrap().len();
     for i in 0..rank {
-        let mut pivot = None;
-        for j in i..n {
-            if table[i][j] {
-                pivot = Some(j);
-                break;
-            }
-        }
+        let pivot = (i..n).find(|&j| table[i][j]);
         if let Some(pivot) = pivot {
             if pivot != i {
                 colop(table, pivot, i);
