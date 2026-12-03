@@ -4,6 +4,8 @@ description = "Quantum circuit synthesis library in rust"
 version = "0.0.11"
 edition = "2021"
 license = "MIT"
+# Keep `rust-version` in sync with `rust-toolchain.toml`.
+rust-version = "1.91"
 repository = "https://github.com/smartiel/rustiq-core"
 documentation = "https://docs.rs/rustiq-core"
 homepage = "https://github.com/smartiel/rustiq-core"

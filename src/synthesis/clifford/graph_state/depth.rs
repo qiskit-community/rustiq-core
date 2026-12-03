@@ -22,10 +22,10 @@ fn score_matrix(graph: &mut GraphState, qubits_used: &[bool]) -> Vec<Vec<i32>> {
 fn pick_best_operation(scores: &[Vec<i32>]) -> (i32, (usize, usize)) {
     let mut best_score = 0;
     let mut best_qubits: (usize, usize) = (0, 0);
-    for i in 0..scores.len() {
-        for j in 0..scores.len() {
-            if scores[i][j] > best_score {
-                best_score = scores[i][j];
+    for (i, row) in scores.iter().enumerate() {
+        for (j, &score) in row.iter().enumerate() {
+            if score > best_score {
+                best_score = score;
                 best_qubits = (i, j);
             }
         }

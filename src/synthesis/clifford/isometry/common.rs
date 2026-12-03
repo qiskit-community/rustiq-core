@@ -109,6 +109,7 @@ mod tests {
     use super::*;
     use crate::structures::IsometryTableau;
 
+    #[allow(clippy::needless_range_loop)]
     fn is_symmetric(table: &Matrix) -> bool {
         for i in 0..table.len() {
             for j in 0..table.len() {
